@@ -5,18 +5,18 @@ class AxonServer < Formula
   desc "Self-hosted Matrix state layer between homeservers and clients"
   homepage "https://github.com/matrix-axon/matrix-axon"
   license "Apache-2.0"
-  version "0.2.3"
+  version "0.2.4"
 
   # Checksums are of the GitHub Release zips from cross-build.yml, not a
   # source build. Asset names are part of that workflow's contract.
   on_macos do
     on_arm do
-      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.2.3/axon-server-macos-silicon.zip"
-      sha256 "0d3f12f3400a83248cab14cb84cd6252daaca6d8da5c2bbdab72946c23b6b905"
+      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.2.4/axon-server-macos-silicon.zip"
+      sha256 "79fb7828ddb32753ffefa75bbfd5a951cc4e5b6eb9b5a9b55415868763a1097e"
     end
     on_intel do
-      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.2.3/axon-server-macos-intel.zip"
-      sha256 "b56c7a03d40eedddf91e0a81a85ee0638e60012f465cf4b06cf6b1da5aba62a4"
+      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.2.4/axon-server-macos-intel.zip"
+      sha256 "347eb5a7f1272cf75fe773e4f6acd0abb660d61919bb8d671a5ea60205bdb689"
     end
   end
 
@@ -26,8 +26,8 @@ class AxonServer < Formula
   on_linux do
     depends_on arch: :x86_64
 
-    url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.2.3/axon-server-linux.zip"
-    sha256 "e9c629a15de13b80d52867c4269d572aad3b6f57db0e56af9b189d3911fad2bf"
+    url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.2.4/axon-server-linux.zip"
+    sha256 "05685ee3e8ac4a9b01dc7e7bcb7e45e4f50b84484ce760f01a36343dbb04c4de"
   end
 
   # postgresql@16 is recommended in the caveats. It is intentionally not
