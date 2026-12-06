@@ -5,18 +5,18 @@ class AxonServer < Formula
   desc "Self-hosted Matrix state layer between homeservers and clients"
   homepage "https://github.com/matrix-axon/matrix-axon"
   license "Apache-2.0"
-  version "0.2.4"
+  version "0.3.0"
 
   # Checksums are of the GitHub Release zips from cross-build.yml, not a
   # source build. Asset names are part of that workflow's contract.
   on_macos do
     on_arm do
-      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.2.4/axon-server-macos-silicon.zip"
-      sha256 "79fb7828ddb32753ffefa75bbfd5a951cc4e5b6eb9b5a9b55415868763a1097e"
+      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.0/axon-server-macos-silicon.zip"
+      sha256 "10a1ded05c7b1e88ee8b69bec56384d9ef199ab23dcb0b831668e16e66dc35f0"
     end
     on_intel do
-      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.2.4/axon-server-macos-intel.zip"
-      sha256 "347eb5a7f1272cf75fe773e4f6acd0abb660d61919bb8d671a5ea60205bdb689"
+      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.0/axon-server-macos-intel.zip"
+      sha256 "f7333b397feb1b8301a38ec383e4b98f37c87140cb8936e45d09bd525d58e10d"
     end
   end
 
@@ -26,8 +26,8 @@ class AxonServer < Formula
   on_linux do
     depends_on arch: :x86_64
 
-    url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.2.4/axon-server-linux.zip"
-    sha256 "05685ee3e8ac4a9b01dc7e7bcb7e45e4f50b84484ce760f01a36343dbb04c4de"
+    url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.0/axon-server-linux.zip"
+    sha256 "e44359a8230aece095dcfc2758f0e05904d15bc3a1242c047338a7ccff17aec6"
   end
 
   # postgresql@16 is recommended in the caveats. It is intentionally not
@@ -161,6 +161,12 @@ class AxonServer < Formula
         Their comments give Linux package paths; under Homebrew those
         servers keep their config in $(brew --prefix)/etc. Installing
         axon-server does not change any of them.
+
+        To serve Axon at a path such as https://example.com/axon/, set
+        base_path = "/axon" under [server] and use the variant at the end
+        of each site file. "Serving Axon under a path" in
+        docs/server-admin.md has the details:
+        https://github.com/matrix-axon/matrix-axon/blob/main/docs/server-admin.md#serving-axon-under-a-path
       EOS
     end
     if OS.linux?
