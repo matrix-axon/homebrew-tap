@@ -2,11 +2,11 @@
 # CI writes this file to matrix-axon/homebrew-tap on a version tag.
 # Edit the template in matrix-axon/matrix-axon, not the generated tap copy.
 cask "axon" do
-  version "0.3.0"
-  sha256 "b6d9bf060ad5560556b1b7d05e6af2fc27cbdf8ff5680e83145779e6f37b0163"
+  version "0.3.1"
+  sha256 "91dce8a40c754420ca28cfed6f9d68c10fb660e99f0d86e96217e7fae92f588d"
 
   # The universal disk image from desktop-build.yml.
-  url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.0/Axon_0.3.0_universal.dmg"
+  url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.1/Axon_0.3.1_universal.dmg"
   name "Axon"
   desc "Native desktop client for a self-hosted Axon server"
   homepage "https://github.com/matrix-axon/matrix-axon"
