@@ -5,29 +5,29 @@ class AxonTui < Formula
   desc "Terminal client for a self-hosted Axon server"
   homepage "https://github.com/matrix-axon/matrix-axon"
   license "Apache-2.0"
-  version "0.3.5"
+  version "0.3.6"
 
   # Checksums are of the GitHub Release zips from cross-build.yml, not a
   # source build. Asset names are part of that workflow's contract.
   on_macos do
     on_arm do
-      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.5/axon-tui-macos-silicon.zip"
-      sha256 "d088b6cb5ca0fe524e5bd74ff8ceae8b0c4d1abd898c7d99fc1dc72d46211b41"
+      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.6/axon-tui-macos-silicon.zip"
+      sha256 "99adac79194ea0d9ec4633b6e6a70b9b156c3c3a4801d98e59ea67216e38500d"
     end
     on_intel do
-      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.5/axon-tui-macos-intel.zip"
-      sha256 "f7fd7b090ad36e576297ede33c47445656bd4d98e5d67363adf69550126c828d"
+      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.6/axon-tui-macos-intel.zip"
+      sha256 "c80ec02a120a4d5527308e185dd1a0a945691d1aca5083862d546effcdfae385"
     end
   end
 
-  # Linux arm64 has no release zip. The url stays unconditional on Linux:
-  # with no url at all, Homebrew stops at "requires at least a URL" before
-  # depends_on arch: can explain.
+  # Linux arm64 has no release zip; the Debian and RPM packages cover it.
+  # The url stays unconditional on Linux: with no url at all, Homebrew stops
+  # at "requires at least a URL" before depends_on arch: can explain.
   on_linux do
     depends_on arch: :x86_64
 
-    url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.5/axon-tui-linux.zip"
-    sha256 "8734bd6576828e6c82f8039c3a45e603f8def3e92a85275f785d4e98b61a78b3"
+    url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.6/axon-tui-linux.zip"
+    sha256 "bb29671b7744c0d7738905a853cc7ef34b9a8549e85212c9764c5040503b5a95"
   end
 
   # A client, not the server. Do not depend on the axon-server formula:
