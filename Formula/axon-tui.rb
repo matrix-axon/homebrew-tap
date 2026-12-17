@@ -5,18 +5,18 @@ class AxonTui < Formula
   desc "Terminal client for a self-hosted Axon server"
   homepage "https://github.com/matrix-axon/matrix-axon"
   license "Apache-2.0"
-  version "0.3.9"
+  version "0.3.10"
 
   # Checksums are of the GitHub Release zips from cross-build.yml, not a
   # source build. Asset names are part of that workflow's contract.
   on_macos do
     on_arm do
-      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.9/axon-tui-macos-silicon.zip"
-      sha256 "a503c39dce07bb241b60afe72ece52a694a7f5b1aa8a576455125aa8ece4569b"
+      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.10/axon-tui-macos-silicon.zip"
+      sha256 "ef1da99fb0168ef39ed5061c948df6129c872e75114c801114110db3bff0dcdb"
     end
     on_intel do
-      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.9/axon-tui-macos-intel.zip"
-      sha256 "f6feae5f4be09dcd309e4ac550543fe9988bf32427e9a3265df0de7e610db5c3"
+      url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.10/axon-tui-macos-intel.zip"
+      sha256 "e9dba0a49c854c7a1d9ecd4ea3cf1f9ae689cb249890e8b9f5cc80bccf7b7593"
     end
   end
 
@@ -26,8 +26,8 @@ class AxonTui < Formula
   on_linux do
     depends_on arch: :x86_64
 
-    url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.9/axon-tui-linux.zip"
-    sha256 "419855c4fb18bb64655999b19056b798707cd64a79e1ffcaf0ec6b91cd0e68f6"
+    url "https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.10/axon-tui-linux.zip"
+    sha256 "bd51333a8eb34824152c6940d6c6dd32c211016d4d267ddc52df4e1843b5f222"
   end
 
   # A client, not the server. Do not depend on the axon-server formula:
